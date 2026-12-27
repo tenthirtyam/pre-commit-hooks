@@ -200,39 +200,43 @@ root `tsconfig.json` that references project references, or a project-specific h
 > However, if any hooks make changes (*e.g.*, due to unformatted files), this will result in a failure
 > and exit with an exit code 1.
 
-## Sponsor
-
-[![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)][sponsor]&nbsp;&nbsp;
-[![Buy me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=white)][buy-me-a-coffee]
-
 ## License
 
-Copyright &copy; Ryan Johnson
+Copyright © [Ryan Johnson][author].
 
 Licensed under the [MIT License][license].
 
-[license]: LICENSE
-[sponsor]: https://github.com/sponsors/tenthirtyam
-[buy-me-a-coffee]: https://buymeacoffee.com/tenthirtyam
-[pre-commit]: https://pre-commit.com
-[shebang]: https://en.wikipedia.org/wiki/Shebang_(Unix)
-[shellcheck]: https://www.shellcheck.net
-[typescript]: https://www.typescriptlang.org/docs/handbook/compiler-options.html
-[eslint]: https://eslint.org
-[prettier]: https://prettier.io
-[jest]: https://jestjs.io/docs/cli#--findrelatedtests-srcfilepath
-[govulncheck]: https://go.dev/security/govulncheck
-[yapf]: https://github.com/google/yapf
-[ruff]: https://github.com/astral-sh/ruff
-[mypy]: https://mypy-lang.org
-[go-vet]: https://pkg.go.dev/cmd/vet
-[staticcheck]: https://staticcheck.io
-[psscriptanalyzer]: https://github.com/PowerShell/PSScriptAnalyzer
-[tflint]: https://github.com/terraform-linters/tflint
-[terrafmt]: https://github.com/katbyte/terrafmt
-[terrafmt-dispatch]: https://tenthirtyam.org/dispatches/2026/04/26/maintain-formatting-of-embedded-terraform-provider-examples-with-terrafmt/
-[hadolint]: https://github.com/hadolint/hadolint
-[yamllint]: https://github.com/adrienverge/yamllint
+See [NOTICE][notice] for additional attribution.
+
+## Sponsor
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)][sponsor]&nbsp;&nbsp;
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=white)][buy-me-a-coffee]
+
 [actionlint]: https://github.com/rhysd/actionlint
 [ansible-lint]: https://ansible.readthedocs.io/projects/lint/
+[author]: https://github.com/tenthirtyam
+[buy-me-a-coffee]: https://buymeacoffee.com/tenthirtyam
+[eslint]: https://eslint.org
+[go-vet]: https://pkg.go.dev/cmd/vet
+[govulncheck]: https://go.dev/security/govulncheck
+[hadolint]: https://github.com/hadolint/hadolint
+[jest]: https://jestjs.io/docs/cli#--findrelatedtests-srcfilepath
+[license]: LICENSE
 [markdownlint-cli2]: https://github.com/DavidAnson/markdownlint-cli2
+[mypy]: https://mypy-lang.org
+[notice]: NOTICE
+[pre-commit]: https://pre-commit.com
+[prettier]: https://prettier.io
+[psscriptanalyzer]: https://github.com/PowerShell/PSScriptAnalyzer
+[ruff]: https://github.com/astral-sh/ruff
+[shebang]: https://en.wikipedia.org/wiki/Shebang_(Unix)
+[shellcheck]: https://www.shellcheck.net
+[sponsor]: https://github.com/sponsors/tenthirtyam
+[staticcheck]: https://staticcheck.io
+[terrafmt]: https://github.com/katbyte/terrafmt
+[terrafmt-dispatch]: https://tenthirtyam.org/dispatches/2026/04/26/maintain-formatting-of-embedded-terraform-provider-examples-with-terrafmt/
+[tflint]: https://github.com/terraform-linters/tflint
+[typescript]: https://www.typescriptlang.org/docs/handbook/compiler-options.html
+[yamllint]: https://github.com/adrienverge/yamllint
+[yapf]: https://github.com/google/yapf
