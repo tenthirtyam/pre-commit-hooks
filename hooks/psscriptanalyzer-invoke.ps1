@@ -1,5 +1,5 @@
-# Copyright (c) Ryan Johnson
 # SPDX-License-Identifier: MIT
+# SPDX-FileCopyrightText: 2025-2026 Ryan Johnson
 
 param(
     [Parameter(Mandatory = $true, Position = 0)]
